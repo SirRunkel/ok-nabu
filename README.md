@@ -2,6 +2,8 @@
 
 A DIY local voice assistant for Home Assistant, built with ESPHome.
 
+![The ok-nabu enclosure with mute active: the logo on top glows red](docs/images/enclosure.jpg)
+
 **Status:** first release.
 
 ## What works
@@ -44,6 +46,10 @@ Tested with ESPHome 2026.11.3.
 
 Inspired by [impatientmaker/esphome-voice-assist](https://github.com/impatientmaker/esphome-voice-assist)
 (MIT), which is based on [this article by Tristam](https://tristam.ie/2024/1126/).
+
+The enclosure was designed from scratch, inspired by
+[REMUS's ReSpeaker Lite enclosure](https://makerworld.com/en/models/1710605-home-automation-voice-assistant-respeaker-lite)
+on MakerWorld.
 
 ## License
 
