@@ -56,8 +56,8 @@ GPIO32 -> DIN [LED 1] DOUT -> ... -> [LED 7] DOUT -> DIN [LED 8]
 Every LED also needs 5 V and GND.
 
 The configuration is set to one LED (`led_count: "1"`). For the full chain, set
-it to `"8"`; all LEDs then show the same status colour. Separate control of the
-front bar (index 0-6) and the logo (index 7) is planned, but not implemented yet.
+it to `"8"`; all LEDs then show the same status colour. The front bar
+(index 0-6) and the logo (index 7) cannot be controlled separately.
 
 ## Power
 

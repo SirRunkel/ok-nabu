@@ -2,7 +2,7 @@
 
 A DIY local voice assistant for Home Assistant, built with ESPHome.
 
-**Status:** work in progress.
+**Status:** first release.
 
 ## What works
 
@@ -12,14 +12,16 @@ A DIY local voice assistant for Home Assistant, built with ESPHome.
 - Status LED, mute touch button, custom touch button
 - Short tones when the wake word is detected and when muting or unmuting
 
-Planned: 7 LEDs in the front plus a separately controlled logo LED. A 3D printed
-enclosure is in progress and not yet part of this repository.
-
 ## Hardware
 
 ESP32 Dev Kit C with 38 pins (ESP32-WROOM-32, CP2102), INMP441 microphone,
 MAX98357A amplifier with a 4 ohm speaker, WS2812B LED and two TTP223 touch
 modules. See [docs/wiring.md](docs/wiring.md).
+
+## Enclosure
+
+The 3D printed enclosure will be published on [MakerWorld](https://makerworld.com).
+A direct link will follow.
 
 ## Getting started
 
