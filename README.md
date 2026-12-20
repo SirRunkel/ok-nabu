@@ -27,9 +27,10 @@ See [docs/wiring.md](docs/wiring.md).
 
 ## Enclosure
 
-The 3D printed enclosure will be published on [MakerWorld](https://makerworld.com)
-under a non-commercial license. A direct link will follow. The MIT license of
-this repository does not apply to the enclosure.
+The 3D printed enclosure is available on
+[MakerWorld](https://makerworld.com/de/models/3865707-esp32-voice-assistant-for-home-assistant-enclosure)
+under a non-commercial license. The MIT license of this repository does not apply
+to the enclosure.
 
 ## Inside
 
