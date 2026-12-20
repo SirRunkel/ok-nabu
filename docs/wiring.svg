@@ -216,4 +216,14 @@
 <text x="1138" y="855" font-size="16" text-anchor="middle" font-weight="bold" fill="#111">8</text>
 <text x="732" y="905" font-size="13" text-anchor="middle" font-weight="normal" fill="#111">LED 1-7: front bar</text>
 <text x="1138" y="905" font-size="13" text-anchor="middle" font-weight="normal" fill="#111">LED 8: top logo</text>
+<rect x="980" y="590" width="180" height="110" rx="8" fill="#f4f6f8" stroke="#333" stroke-width="1.5"/>
+<text x="1070.0" y="582" font-size="15" text-anchor="middle" font-weight="bold" fill="#111">USB-C socket: power in</text>
+<text x="990" y="630" font-size="14" text-anchor="start" font-weight="normal" fill="#111">+ (red)</text>
+<polyline points="972,625 980,625" fill="none" stroke="#d32f2f" stroke-width="3"/>
+<rect x="932" y="615" width="40" height="20" rx="4" fill="#d32f2f"/>
+<text x="952" y="630" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">5V</text>
+<text x="990" y="668" font-size="14" text-anchor="start" font-weight="normal" fill="#111">&#8722; (black)</text>
+<polyline points="972,663 980,663" fill="none" stroke="#111111" stroke-width="3"/>
+<rect x="932" y="653" width="40" height="20" rx="4" fill="#111111"/>
+<text x="952" y="668" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">GND</text>
 </svg>

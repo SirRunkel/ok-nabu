@@ -30,6 +30,14 @@ The 3D printed enclosure will be published on [MakerWorld](https://makerworld.co
 under a non-commercial license. A direct link will follow. The MIT license of
 this repository does not apply to the enclosure.
 
+## Inside
+
+![ESP32 board mounted upright behind the holder for the touch modules and LED](docs/images/inside-esp32.jpg)
+
+![Speaker in its mount, MAX98357A amplifier on the right, perfboard behind](docs/images/inside-speaker.jpg)
+
+![From above: touch modules on both ends, microphone and LED in between](docs/images/inside-top.jpg)
+
 ## Getting started
 
 1. Copy `esphome/secrets.yaml.example` to `esphome/secrets.yaml` and fill it in.

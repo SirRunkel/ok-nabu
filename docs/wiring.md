@@ -13,6 +13,7 @@ Tested: microphone, amplifier, speaker, one LED and both touch buttons. Not yet 
 | 8x WS2812B single LED boards | one chain: 7 in a row (front), then 1 on top (logo) |
 | 2x TTP223 touch module | mute and custom button, momentary mode (solder pads A and B open) |
 | 100 kOhm resistor | MAX98357A GAIN to GND (15 dB) |
+| USB-C panel socket with two wires | snaps into the back of the enclosure, power only, about 15 x 9 mm |
 
 ## Connections
 
@@ -38,6 +39,8 @@ position.
 | MAX98357A LRC | GPIO26 |
 | MAX98357A BCLK | GPIO25 |
 | MAX98357A DIN | GPIO27 |
+| USB-C socket red (+) | V5 (5 V) |
+| USB-C socket black (-) | GND |
 | First LED 5V | V5 (5 V) |
 | First LED GND | GND |
 | First LED DIN | GPIO32 |
@@ -62,3 +65,11 @@ it to `"8"`; all LEDs then show the same status colour. The front bar
 ## Power
 
 Use a USB supply with at least 2 A.
+
+In the enclosure the device is powered through the USB-C socket, which carries
+no data. To flash over USB, open the enclosure and use the micro USB port of the
+ESP32 board. Unplug the USB-C socket first.
+
+Two-wire USB-C sockets often lack the resistors that a USB-C charger needs to
+detect a device. If the board stays off with a USB-C to USB-C cable, use a
+USB-A to USB-C cable.
