@@ -20,8 +20,9 @@ modules. See [docs/wiring.md](docs/wiring.md).
 
 ## Enclosure
 
-The 3D printed enclosure will be published on [MakerWorld](https://makerworld.com).
-A direct link will follow.
+The 3D printed enclosure will be published on [MakerWorld](https://makerworld.com)
+under a non-commercial license. A direct link will follow. The MIT license of
+this repository does not apply to the enclosure.
 
 ## Getting started
 
