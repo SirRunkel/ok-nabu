@@ -22,7 +22,8 @@ A DIY local voice assistant for Home Assistant, built with ESPHome.
 
 ESP32 Dev Kit C with 38 pins (ESP32-WROOM-32, CP2102), INMP441 microphone,
 MAX98357A amplifier with a 4 ohm speaker, WS2812B LED and two TTP223 touch
-modules. See [docs/wiring.md](docs/wiring.md).
+modules. In the enclosure the ESP32 sits on a 4 x 6 cm perfboard.
+See [docs/wiring.md](docs/wiring.md).
 
 ## Enclosure
 
