@@ -38,6 +38,18 @@ this repository does not apply to the enclosure.
 
 ![From above: touch modules on both ends, microphone and LED in between](docs/images/inside-top.jpg)
 
+## Assembly
+
+![Animation: speaker and carrier board into the base, modules into the IO holder, holder onto the base, cover on top](docs/images/assembly.gif)
+
+1. Put the speaker into the base.
+2. Slide the carrier board with the ESP32 into the base.
+3. Fit the touch modules, the microphone and the LED into the IO holder.
+4. Put the IO holder on the base.
+5. Put the cover on.
+
+The animation leaves out the wires, and the electronic parts are simplified.
+
 ## Getting started
 
 1. Copy `esphome/secrets.yaml.example` to `esphome/secrets.yaml` and fill it in.
