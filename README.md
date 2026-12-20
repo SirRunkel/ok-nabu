@@ -14,6 +14,10 @@ A DIY local voice assistant for Home Assistant, built with ESPHome.
 - Status LED, mute touch button, custom touch button
 - Short tones when the wake word is detected and when muting or unmuting
 
+## Demo
+
+![A voice command: the logo glows blue while listening and green while replying](docs/images/demo.gif)
+
 ## Hardware
 
 ESP32 Dev Kit C with 38 pins (ESP32-WROOM-32, CP2102), INMP441 microphone,
