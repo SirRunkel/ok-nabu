@@ -8,6 +8,7 @@ Tested: microphone, amplifier, speaker, one LED and both touch buttons. Not yet 
 |------|-------|
 | ESP32 Dev Kit C (AZ-Delivery), ESP32-WROOM-32, 38 pins, CP2102, micro USB | 4 MB flash, no PSRAM |
 | Perfboard, 4 x 6 cm | carries the ESP32 and slides into the base of the enclosure; often part of hobby assortment boxes, for example on Amazon |
+| 4 self-tapping countersunk screws, M3 x 6 mm | fasten the cover to the base of the enclosure |
 | INMP441 | I2S microphone |
 | MAX98357A | I2S amplifier. Amplifier modules with an analog input do not work. |
 | Speaker, 4 ohm, 3 W | |

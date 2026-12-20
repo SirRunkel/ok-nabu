@@ -41,13 +41,15 @@ this repository does not apply to the enclosure.
 
 ## Assembly
 
-![Animation: speaker and carrier board into the base, modules into the IO holder, holder onto the base, cover on top](docs/images/assembly.gif)
+![Animation: speaker and carrier board into the base, modules into the IO holder, holder onto the base, cover on top, four screws from below](docs/images/assembly.gif)
 
 1. Put the speaker into the base.
 2. Slide the carrier board with the ESP32 into the base.
 3. Fit the touch modules, the microphone and the LED into the IO holder.
 4. Put the IO holder on the base.
 5. Put the cover on.
+6. Fasten it to the base with four self-tapping countersunk screws, M3 x 6 mm,
+   from below.
 
 The animation leaves out the wires, and the electronic parts are simplified.
 
