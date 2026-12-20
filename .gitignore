@@ -1,0 +1,13 @@
+# Third-party reference material, never published
+/original/
+
+# Private experiments and pre-tests, never published
+/private/
+
+# Secrets and local build output
+secrets.yaml
+.esphome/
+
+# Local tooling
+.claude/
+.DS_Store

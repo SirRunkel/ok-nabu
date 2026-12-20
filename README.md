@@ -1,0 +1,47 @@
+# ok-nabu
+
+A DIY local voice assistant for Home Assistant, built with ESPHome.
+
+**Status:** work in progress.
+
+## What works
+
+- Wake word "Okay Nabu", detected on the device
+- Voice commands through a Home Assistant Assist pipeline
+- Spoken replies on a local speaker, with adjustable volume
+- Status LED, mute touch button, custom touch button
+- Short tones when the wake word is detected and when muting or unmuting
+
+Planned: 7 LEDs in the front plus a separately controlled logo LED. A 3D printed
+enclosure is in progress and not yet part of this repository.
+
+## Hardware
+
+ESP32 Dev Kit C with 38 pins (ESP32-WROOM-32, CP2102), INMP441 microphone,
+MAX98357A amplifier with a 4 ohm speaker, WS2812B LED and two TTP223 touch
+modules. See [docs/wiring.md](docs/wiring.md).
+
+## Getting started
+
+1. Copy `esphome/secrets.yaml.example` to `esphome/secrets.yaml` and fill it in.
+2. Flash with `esphome run esphome/ok-nabu.yaml`, or use ESPHome Device Builder.
+3. Add the device in Home Assistant.
+4. Set the loudness with the "Speaker volume" control (default 85 %).
+
+Tested with ESPHome 2026.11.3.
+
+## Layout
+
+| Folder     | Content                                   |
+|------------|-------------------------------------------|
+| `esphome/` | ESPHome configuration                     |
+| `docs/`    | Documentation and wiring schematics       |
+
+## Credits
+
+Inspired by [impatientmaker/esphome-voice-assist](https://github.com/impatientmaker/esphome-voice-assist)
+(MIT), which is based on [this article by Tristam](https://tristam.ie/2024/1126/).
+
+## License
+
+MIT, see [LICENSE](LICENSE).

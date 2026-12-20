@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" width="1200" height="960" font-family="Helvetica, Arial, sans-serif">
+<rect width="1200" height="960" fill="#fff"/>
+<text x="30" y="36" font-size="24" text-anchor="start" font-weight="bold" fill="#111">ok-nabu wiring</text>
+<text x="30" y="58" font-size="13" text-anchor="start" font-weight="normal" fill="#555">LEDs 2-8 are not yet tested. Pins with the same coloured tag (5V, 3V3, GND) are connected together. Module pin order is not physical.</text>
+<rect x="560" y="90" width="200" height="620" rx="8" fill="#e8eef7" stroke="#333" stroke-width="1.5"/>
+<text x="660.0" y="82" font-size="15" text-anchor="middle" font-weight="bold" fill="#111">ESP32 Dev Kit C, 38 pins (USB at bottom)</text>
+<circle cx="560" cy="108" r="4" fill="#111"/>
+<text x="572" y="113" font-size="14" text-anchor="start" font-weight="bold" fill="#111">3V3</text>
+<circle cx="760" cy="108" r="4" fill="#bbb"/>
+<text x="748" y="113" font-size="14" text-anchor="end" font-weight="normal" fill="#999">GND</text>
+<circle cx="560" cy="140" r="4" fill="#bbb"/>
+<text x="572" y="145" font-size="14" text-anchor="start" font-weight="normal" fill="#999">EN</text>
+<circle cx="760" cy="140" r="4" fill="#bbb"/>
+<text x="748" y="145" font-size="14" text-anchor="end" font-weight="normal" fill="#999">G23</text>
+<circle cx="560" cy="172" r="4" fill="#bbb"/>
+<text x="572" y="177" font-size="14" text-anchor="start" font-weight="normal" fill="#999">SP</text>
+<circle cx="760" cy="172" r="4" fill="#bbb"/>
+<text x="748" y="177" font-size="14" text-anchor="end" font-weight="normal" fill="#999">G22</text>
+<circle cx="560" cy="204" r="4" fill="#bbb"/>
+<text x="572" y="209" font-size="14" text-anchor="start" font-weight="normal" fill="#999">SN</text>
+<circle cx="760" cy="204" r="4" fill="#bbb"/>
+<text x="748" y="209" font-size="14" text-anchor="end" font-weight="normal" fill="#999">TXD</text>
+<circle cx="560" cy="236" r="4" fill="#bbb"/>
+<text x="572" y="241" font-size="14" text-anchor="start" font-weight="normal" fill="#999">G34</text>
+<circle cx="760" cy="236" r="4" fill="#bbb"/>
+<text x="748" y="241" font-size="14" text-anchor="end" font-weight="normal" fill="#999">RXD</text>
+<circle cx="560" cy="268" r="4" fill="#bbb"/>
+<text x="572" y="273" font-size="14" text-anchor="start" font-weight="normal" fill="#999">G35</text>
+<circle cx="760" cy="268" r="4" fill="#bbb"/>
+<text x="748" y="273" font-size="14" text-anchor="end" font-weight="normal" fill="#999">G21</text>
+<circle cx="560" cy="300" r="4" fill="#111"/>
+<text x="572" y="305" font-size="14" text-anchor="start" font-weight="bold" fill="#111">G32</text>
+<circle cx="760" cy="300" r="4" fill="#111"/>
+<text x="748" y="305" font-size="14" text-anchor="end" font-weight="bold" fill="#111">GND</text>
+<circle cx="560" cy="332" r="4" fill="#111"/>
+<text x="572" y="337" font-size="14" text-anchor="start" font-weight="bold" fill="#111">G33</text>
+<circle cx="760" cy="332" r="4" fill="#111"/>
+<text x="748" y="337" font-size="14" text-anchor="end" font-weight="bold" fill="#111">G19</text>
+<circle cx="560" cy="364" r="4" fill="#111"/>
+<text x="572" y="369" font-size="14" text-anchor="start" font-weight="bold" fill="#111">G25</text>
+<circle cx="760" cy="364" r="4" fill="#111"/>
+<text x="748" y="369" font-size="14" text-anchor="end" font-weight="bold" fill="#111">G18</text>
+<circle cx="560" cy="396" r="4" fill="#111"/>
+<text x="572" y="401" font-size="14" text-anchor="start" font-weight="bold" fill="#111">G26</text>
+<circle cx="760" cy="396" r="4" fill="#bbb"/>
+<text x="748" y="401" font-size="14" text-anchor="end" font-weight="normal" fill="#999">G5</text>
+<circle cx="560" cy="428" r="4" fill="#111"/>
+<text x="572" y="433" font-size="14" text-anchor="start" font-weight="bold" fill="#111">G27</text>
+<circle cx="760" cy="428" r="4" fill="#bbb"/>
+<text x="748" y="433" font-size="14" text-anchor="end" font-weight="normal" fill="#999">G17</text>
+<circle cx="560" cy="460" r="4" fill="#bbb"/>
+<text x="572" y="465" font-size="14" text-anchor="start" font-weight="normal" fill="#999">G14</text>
+<circle cx="760" cy="460" r="4" fill="#bbb"/>
+<text x="748" y="465" font-size="14" text-anchor="end" font-weight="normal" fill="#999">G16</text>
+<circle cx="560" cy="492" r="4" fill="#bbb"/>
+<text x="572" y="497" font-size="14" text-anchor="start" font-weight="normal" fill="#999">G12</text>
+<circle cx="760" cy="492" r="4" fill="#bbb"/>
+<text x="748" y="497" font-size="14" text-anchor="end" font-weight="normal" fill="#999">G4</text>
+<circle cx="560" cy="524" r="4" fill="#111"/>
+<text x="572" y="529" font-size="14" text-anchor="start" font-weight="bold" fill="#111">GND</text>
+<circle cx="760" cy="524" r="4" fill="#bbb"/>
+<text x="748" y="529" font-size="14" text-anchor="end" font-weight="normal" fill="#999">G0</text>
+<circle cx="560" cy="556" r="4" fill="#bbb"/>
+<text x="572" y="561" font-size="14" text-anchor="start" font-weight="normal" fill="#999">G13</text>
+<circle cx="760" cy="556" r="4" fill="#bbb"/>
+<text x="748" y="561" font-size="14" text-anchor="end" font-weight="normal" fill="#999">G2</text>
+<circle cx="560" cy="588" r="4" fill="#bbb"/>
+<text x="572" y="593" font-size="14" text-anchor="start" font-weight="normal" fill="#999">SD2</text>
+<circle cx="760" cy="588" r="4" fill="#bbb"/>
+<text x="748" y="593" font-size="14" text-anchor="end" font-weight="normal" fill="#999">G15</text>
+<circle cx="560" cy="620" r="4" fill="#bbb"/>
+<text x="572" y="625" font-size="14" text-anchor="start" font-weight="normal" fill="#999">SD3</text>
+<circle cx="760" cy="620" r="4" fill="#bbb"/>
+<text x="748" y="625" font-size="14" text-anchor="end" font-weight="normal" fill="#999">SD1</text>
+<circle cx="560" cy="652" r="4" fill="#bbb"/>
+<text x="572" y="657" font-size="14" text-anchor="start" font-weight="normal" fill="#999">CMD</text>
+<circle cx="760" cy="652" r="4" fill="#bbb"/>
+<text x="748" y="657" font-size="14" text-anchor="end" font-weight="normal" fill="#999">SD0</text>
+<circle cx="560" cy="684" r="4" fill="#111"/>
+<text x="572" y="689" font-size="14" text-anchor="start" font-weight="bold" fill="#111">V5</text>
+<circle cx="760" cy="684" r="4" fill="#bbb"/>
+<text x="748" y="689" font-size="14" text-anchor="end" font-weight="normal" fill="#999">CLK</text>
+<text x="660" y="702" font-size="12" text-anchor="middle" font-weight="normal" fill="#666">micro USB</text>
+<polyline points="552,108 560,108" fill="none" stroke="#ef6c00" stroke-width="3"/>
+<rect x="512" y="98" width="40" height="20" rx="4" fill="#ef6c00"/>
+<text x="532" y="113" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">3V3</text>
+<polyline points="552,524 560,524" fill="none" stroke="#111111" stroke-width="3"/>
+<rect x="512" y="514" width="40" height="20" rx="4" fill="#111111"/>
+<text x="532" y="529" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">GND</text>
+<polyline points="552,684 560,684" fill="none" stroke="#d32f2f" stroke-width="3"/>
+<rect x="512" y="674" width="40" height="20" rx="4" fill="#d32f2f"/>
+<text x="532" y="689" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">5V</text>
+<polyline points="760,300 774,300" fill="none" stroke="#111111" stroke-width="3"/>
+<rect x="774" y="290" width="40" height="20" rx="4" fill="#111111"/>
+<text x="794" y="305" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">GND</text>
+<rect x="60" y="200" width="180" height="112" rx="8" fill="#f4f6f8" stroke="#333" stroke-width="1.5"/>
+<text x="150.0" y="192" font-size="15" text-anchor="middle" font-weight="bold" fill="#111">WS2812B LED 1</text>
+<text x="230" y="305" font-size="14" text-anchor="end" font-weight="normal" fill="#111">DIN</text>
+<polyline points="560,300 240,300" fill="none" stroke="#8e24aa" stroke-width="3"/>
+<text x="230" y="235" font-size="14" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<polyline points="240,230 254,230" fill="none" stroke="#d32f2f" stroke-width="3"/>
+<rect x="254" y="220" width="40" height="20" rx="4" fill="#d32f2f"/>
+<text x="274" y="235" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">5V</text>
+<text x="230" y="265" font-size="14" text-anchor="end" font-weight="normal" fill="#111">GND</text>
+<polyline points="240,260 254,260" fill="none" stroke="#111111" stroke-width="3"/>
+<rect x="254" y="250" width="40" height="20" rx="4" fill="#111111"/>
+<text x="274" y="265" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">GND</text>
+<rect x="60" y="316" width="180" height="204" rx="8" fill="#f4f6f8" stroke="#333" stroke-width="1.5"/>
+<text x="150.0" y="308" font-size="15" text-anchor="middle" font-weight="bold" fill="#111"></text>
+<text x="72" y="410" font-size="15" text-anchor="start" font-weight="bold" fill="#111">INMP441</text>
+<text x="72" y="430" font-size="15" text-anchor="start" font-weight="bold" fill="#111">microphone</text>
+<text x="230" y="337" font-size="14" text-anchor="end" font-weight="normal" fill="#111">SD</text>
+<polyline points="560,332 240,332" fill="none" stroke="#2e7d32" stroke-width="3"/>
+<text x="230" y="369" font-size="14" text-anchor="end" font-weight="normal" fill="#111">SCK</text>
+<polyline points="560,364 240,364" fill="none" stroke="#f9a825" stroke-width="3"/>
+<text x="230" y="401" font-size="14" text-anchor="end" font-weight="normal" fill="#111">WS</text>
+<polyline points="560,396 240,396" fill="none" stroke="#0277bd" stroke-width="3"/>
+<text x="230" y="453" font-size="14" text-anchor="end" font-weight="normal" fill="#111">VDD</text>
+<polyline points="240,448 254,448" fill="none" stroke="#ef6c00" stroke-width="3"/>
+<rect x="254" y="438" width="40" height="20" rx="4" fill="#ef6c00"/>
+<text x="274" y="453" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">3V3</text>
+<text x="230" y="479" font-size="14" text-anchor="end" font-weight="normal" fill="#111">GND</text>
+<polyline points="240,474 254,474" fill="none" stroke="#111111" stroke-width="3"/>
+<rect x="254" y="464" width="40" height="20" rx="4" fill="#111111"/>
+<text x="274" y="479" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">GND</text>
+<text x="230" y="505" font-size="14" text-anchor="end" font-weight="normal" fill="#111">L/R</text>
+<polyline points="240,500 254,500" fill="none" stroke="#111111" stroke-width="3"/>
+<rect x="254" y="490" width="40" height="20" rx="4" fill="#111111"/>
+<text x="274" y="505" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">GND</text>
+<rect x="60" y="560" width="180" height="190" rx="8" fill="#f4f6f8" stroke="#333" stroke-width="1.5"/>
+<text x="150.0" y="552" font-size="15" text-anchor="middle" font-weight="bold" fill="#111">MAX98357A amplifier</text>
+<text x="230" y="585" font-size="14" text-anchor="end" font-weight="normal" fill="#111">LRC</text>
+<polyline points="560,396 470,396 470,580 240,580" fill="none" stroke="#0277bd" stroke-width="3"/>
+<text x="230" y="613" font-size="14" text-anchor="end" font-weight="normal" fill="#111">BCLK</text>
+<polyline points="560,364 500,364 500,608 240,608" fill="none" stroke="#f9a825" stroke-width="3"/>
+<text x="230" y="641" font-size="14" text-anchor="end" font-weight="normal" fill="#111">DIN</text>
+<polyline points="560,428 440,428 440,636 240,636" fill="none" stroke="#6d4c41" stroke-width="3"/>
+<circle cx="500" cy="364" r="5" fill="#f9a825"/>
+<circle cx="470" cy="396" r="5" fill="#0277bd"/>
+<text x="230" y="673" font-size="14" text-anchor="end" font-weight="normal" fill="#111">VIN</text>
+<polyline points="240,668 254,668" fill="none" stroke="#d32f2f" stroke-width="3"/>
+<rect x="254" y="658" width="40" height="20" rx="4" fill="#d32f2f"/>
+<text x="274" y="673" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">5V</text>
+<text x="230" y="701" font-size="14" text-anchor="end" font-weight="normal" fill="#111">GND</text>
+<polyline points="240,696 254,696" fill="none" stroke="#111111" stroke-width="3"/>
+<rect x="254" y="686" width="40" height="20" rx="4" fill="#111111"/>
+<text x="274" y="701" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">GND</text>
+<text x="230" y="731" font-size="14" text-anchor="end" font-weight="normal" fill="#111">GAIN</text>
+<polyline points="240,726 280,726" fill="none" stroke="#111" stroke-width="3"/>
+<rect x="280" y="716" width="70" height="20" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="315" y="731" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">100 k&#937;</text>
+<polyline points="350,726 370,726" fill="none" stroke="#111" stroke-width="3"/>
+<rect x="370" y="716" width="40" height="20" rx="4" fill="#111111"/>
+<text x="390" y="731" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">GND</text>
+<polyline points="110,750 110,820" fill="none" stroke="#d32f2f" stroke-width="3"/>
+<polyline points="170,750 170,820" fill="none" stroke="#111" stroke-width="3"/>
+<text x="102" y="768" font-size="16" text-anchor="end" font-weight="bold" fill="#111">+</text>
+<text x="178" y="768" font-size="16" text-anchor="start" font-weight="bold" fill="#111">&#8722;</text>
+<rect x="80" y="820" width="120" height="60" rx="8" fill="#f4f6f8" stroke="#333" stroke-width="1.5"/>
+<text x="140.0" y="812" font-size="15" text-anchor="middle" font-weight="bold" fill="#111"></text>
+<text x="140" y="855" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">Speaker 4 &#937; 3 W</text>
+<rect x="980" y="150" width="180" height="110" rx="8" fill="#f4f6f8" stroke="#333" stroke-width="1.5"/>
+<text x="1070.0" y="142" font-size="15" text-anchor="middle" font-weight="bold" fill="#111">TTP223 touch: custom</text>
+<polyline points="760,332 880,332 880,180 980,180" fill="none" stroke="#00838f" stroke-width="3"/>
+<text x="990" y="185" font-size="14" text-anchor="start" font-weight="normal" fill="#111">I/O</text>
+<text x="990" y="212" font-size="14" text-anchor="start" font-weight="normal" fill="#111">VCC</text>
+<polyline points="972,207 980,207" fill="none" stroke="#ef6c00" stroke-width="3"/>
+<rect x="932" y="197" width="40" height="20" rx="4" fill="#ef6c00"/>
+<text x="952" y="212" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">3V3</text>
+<text x="990" y="240" font-size="14" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<polyline points="972,235 980,235" fill="none" stroke="#111111" stroke-width="3"/>
+<rect x="932" y="225" width="40" height="20" rx="4" fill="#111111"/>
+<text x="952" y="240" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">GND</text>
+<rect x="980" y="410" width="180" height="110" rx="8" fill="#f4f6f8" stroke="#333" stroke-width="1.5"/>
+<text x="1070.0" y="402" font-size="15" text-anchor="middle" font-weight="bold" fill="#111">TTP223 touch: mute</text>
+<polyline points="760,364 860,364 860,440 980,440" fill="none" stroke="#c2185b" stroke-width="3"/>
+<text x="990" y="445" font-size="14" text-anchor="start" font-weight="normal" fill="#111">I/O</text>
+<text x="990" y="472" font-size="14" text-anchor="start" font-weight="normal" fill="#111">VCC</text>
+<polyline points="972,467 980,467" fill="none" stroke="#ef6c00" stroke-width="3"/>
+<rect x="932" y="457" width="40" height="20" rx="4" fill="#ef6c00"/>
+<text x="952" y="472" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">3V3</text>
+<text x="990" y="500" font-size="14" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<polyline points="972,495 980,495" fill="none" stroke="#111111" stroke-width="3"/>
+<rect x="932" y="485" width="40" height="20" rx="4" fill="#111111"/>
+<text x="952" y="500" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">GND</text>
+<text x="420" y="800" font-size="14" text-anchor="start" font-weight="bold" fill="#111">LED chain: DOUT of each LED goes to DIN of the next one. Every LED also needs 5V and GND.</text>
+<circle cx="450" cy="850" r="28" fill="#f4f6f8" stroke="#333" stroke-width="1.5"/>
+<text x="450" y="855" font-size="16" text-anchor="middle" font-weight="bold" fill="#111">1</text>
+<polyline points="478,850 512,850" fill="none" stroke="#8e24aa" stroke-width="3"/>
+<polygon points="516,850 507,845 507,855" fill="#8e24aa"/>
+<circle cx="544" cy="850" r="28" fill="#f4f6f8" stroke="#333" stroke-width="1.5"/>
+<text x="544" y="855" font-size="16" text-anchor="middle" font-weight="bold" fill="#111">2</text>
+<polyline points="572,850 606,850" fill="none" stroke="#8e24aa" stroke-width="3"/>
+<polygon points="610,850 601,845 601,855" fill="#8e24aa"/>
+<circle cx="638" cy="850" r="28" fill="#f4f6f8" stroke="#333" stroke-width="1.5"/>
+<text x="638" y="855" font-size="16" text-anchor="middle" font-weight="bold" fill="#111">3</text>
+<polyline points="666,850 700,850" fill="none" stroke="#8e24aa" stroke-width="3"/>
+<polygon points="704,850 695,845 695,855" fill="#8e24aa"/>
+<circle cx="732" cy="850" r="28" fill="#f4f6f8" stroke="#333" stroke-width="1.5"/>
+<text x="732" y="855" font-size="16" text-anchor="middle" font-weight="bold" fill="#111">4</text>
+<polyline points="760,850 794,850" fill="none" stroke="#8e24aa" stroke-width="3"/>
+<polygon points="798,850 789,845 789,855" fill="#8e24aa"/>
+<circle cx="826" cy="850" r="28" fill="#f4f6f8" stroke="#333" stroke-width="1.5"/>
+<text x="826" y="855" font-size="16" text-anchor="middle" font-weight="bold" fill="#111">5</text>
+<polyline points="854,850 888,850" fill="none" stroke="#8e24aa" stroke-width="3"/>
+<polygon points="892,850 883,845 883,855" fill="#8e24aa"/>
+<circle cx="920" cy="850" r="28" fill="#f4f6f8" stroke="#333" stroke-width="1.5"/>
+<text x="920" y="855" font-size="16" text-anchor="middle" font-weight="bold" fill="#111">6</text>
+<polyline points="948,850 982,850" fill="none" stroke="#8e24aa" stroke-width="3"/>
+<polygon points="986,850 977,845 977,855" fill="#8e24aa"/>
+<circle cx="1014" cy="850" r="28" fill="#f4f6f8" stroke="#333" stroke-width="1.5"/>
+<text x="1014" y="855" font-size="16" text-anchor="middle" font-weight="bold" fill="#111">7</text>
+<polyline points="1042,850 1106,850" fill="none" stroke="#8e24aa" stroke-width="3"/>
+<polygon points="1110,850 1101,845 1101,855" fill="#8e24aa"/>
+<circle cx="1138" cy="850" r="28" fill="#fff3cd" stroke="#333" stroke-width="1.5"/>
+<text x="1138" y="855" font-size="16" text-anchor="middle" font-weight="bold" fill="#111">8</text>
+<text x="732" y="905" font-size="13" text-anchor="middle" font-weight="normal" fill="#111">LED 1-7: front bar</text>
+<text x="1138" y="905" font-size="13" text-anchor="middle" font-weight="normal" fill="#111">LED 8: top logo</text>
+</svg>
