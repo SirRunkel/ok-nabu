@@ -93,6 +93,25 @@ speaker:
     sample_rate: 16000
     bits_per_sample: 32bit
 
+# No PSRAM: keep the small network buffers to save memory.
+network:
+  enable_high_performance: false
+
+# Plays replies and announcements (assist_satellite.announce).
+media_player:
+  - platform: speaker
+    id: player
+    name: Speaker
+    volume_initial: 85%
+    # The default of 1 MB needs PSRAM.
+    buffer_size: 32000
+    announcement_pipeline:
+      speaker: spk
+      # WAV needs far less memory and CPU than FLAC or MP3.
+      format: WAV
+      sample_rate: 16000
+      num_channels: 1
+
 # Short feedback tones on the speaker.
 rtttl:
   id: beeper
@@ -103,7 +122,7 @@ rtttl:
   on_finished_playback:
     - speaker.volume_set:
         id: spk
-        volume: !lambda return id(speaker_volume).state / 100.0;
+        volume: !lambda return id(player).volume;
 
 micro_wake_word:
   id: wake_word
@@ -125,7 +144,7 @@ voice_assistant:
   id: assistant
   microphone: mic
   micro_wake_word: wake_word
-  speaker: spk
+  media_player: player
   noise_suppression_level: 2
   auto_gain: 31dBFS
   volume_multiplier: 2.0
@@ -172,6 +191,15 @@ voice_assistant:
         then:
           - light.turn_off: status_led
           - micro_wake_word.start:
+        else:
+          # An announcement can arrive while muted: show "muted" again.
+          - light.turn_on:
+              id: status_led
+              red: 100%
+              green: 0%
+              blue: 0%
+              brightness: 80%
+              effect: none
 
 switch:
   - platform: template
@@ -216,22 +244,26 @@ switch:
             - micro_wake_word.start:
 
 number:
-  # Speaker volume, adjustable in Home Assistant.
+  # Speaker volume, adjustable in Home Assistant. It mirrors the media player,
+  # which stores the value. Publishing never writes back, so there is no loop.
   - platform: template
     id: speaker_volume
     name: Speaker volume
     icon: mdi:volume-high
     unit_of_measurement: "%"
-    min_value: 10
+    min_value: 0
     max_value: 100
     step: 5
-    initial_value: 85
-    restore_value: true
-    optimistic: true
-    on_value:
-      - speaker.volume_set:
-          id: spk
-          volume: !lambda return x / 100.0;
+    update_interval: 1s
+    lambda: |-
+      const float volume = roundf(id(player).volume * 100.0f);
+      if (id(speaker_volume).state == volume)
+        return {};
+      return volume;
+    set_action:
+      - media_player.volume_set:
+          id: player
+          volume: !lambda return x / 100.0f;
 
 binary_sensor:
   # TTP223 modules drive the pin high while touched. The pull-down keeps

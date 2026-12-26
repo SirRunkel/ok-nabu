@@ -11,6 +11,7 @@ A DIY local voice assistant for Home Assistant, built with ESPHome.
 - Wake word "Okay Nabu", detected on the device
 - Voice commands through a Home Assistant Assist pipeline
 - Spoken replies on a local speaker, with adjustable volume
+- Announcements from Home Assistant (`assist_satellite.announce`)
 - Status LED, mute touch button, custom touch button
 - Short tones when the wake word is detected and when muting or unmuting
 
@@ -62,6 +63,20 @@ The animation leaves out the wires, and the electronic parts are simplified.
 4. Set the loudness with the "Speaker volume" control (default 85 %).
 
 Tested with ESPHome 2026.11.3.
+
+## Announcements
+
+The device plays announcements from an automation or script:
+
+```yaml
+action: assist_satellite.announce
+target:
+  entity_id: assist_satellite.ok_nabu_assist_satellite  # use your entity ID
+data:
+  message: "Please open a window."
+```
+
+Announcements are also played while the microphone is muted.
 
 ## Layout
 
