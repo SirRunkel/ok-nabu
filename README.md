@@ -77,6 +77,7 @@ data:
 ```
 
 Announcements are also played while the microphone is muted.
+While the device is speaking, it does not listen for the wake word.
 
 ## Layout
 
